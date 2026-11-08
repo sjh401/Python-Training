@@ -1,27 +1,41 @@
 from math import *
-# lesson 1
-print("hello world")
+# # lesson 1
+# print("hello world")
 
-# lesson 2
-print("   /|")
-print("  / |")
-print(" /  |")
-print("/___|")
+# # lesson 2
+# print("   /|")
+# print("  / |")
+# print(" /  |")
+# print("/___|")
 
-# lesson 3
-phrase = "Giraffe Academy"
-print(phrase)
+# # lesson 3
+# phrase = "Giraffe Academy"
+# print(phrase)
 
-# lesson 4
-# numbers
-print(round(3.7))
-print(max(4,6,5))
-print(floor(3.7))
-print(ceil(3.7))
-print(pow(2,3))
-print(sqrt(36))
+# # lesson 4
+# # numbers
+# print(round(3.7))
+# print(max(4,6,5))
+# print(floor(3.7))
+# print(ceil(3.7))
+# print(pow(2,3))
+# print(sqrt(36))
 
-# lesson 5
-name = input("Enter your name: ")
-age = input("Enter your age:")
-print("Hello " + name +"! You are " + age +".")
+# # lesson 5
+# name = input("Enter your name: ")
+# age = input("Enter your age:")
+# print("Hello " + name +"! You are " + age +".")
+
+# # lesson 6
+# num1 = input("enter a number: ")
+# num2 = input("enter a second number: ")
+# result = float(num1) + float(num2)
+# print(result)
+
+# lesson 7
+dougs = ["Doug", "doug", "DOUG", "dOUG", "DoUg"]
+print(dougs[0])
+print(dougs[1:])
+print(dougs[1:3])
+print(dougs[2])
+print(dougs[-1])
