@@ -32,10 +32,28 @@ from math import *
 # result = float(num1) + float(num2)
 # print(result)
 
-# lesson 7
-dougs = ["Doug", "doug", "DOUG", "dOUG", "DoUg"]
-print(dougs[0])
-print(dougs[1:])
-print(dougs[1:3])
-print(dougs[2])
-print(dougs[-1])
+# # lesson 7
+# dougs = ["Doug", "doug", "DOUG", "dOUG", "DoUg"]
+# print(dougs[0])
+# print(dougs[1:])
+# print(dougs[1:3])
+# print(dougs[2])
+# print(dougs[-1])
+
+# lesson 8
+lucky_numbers = [4, 55, 19, 99, 8, 16, 23, 42]
+friends = ["Doug", "Melvin",  "Melvin", "Austin", "Melvin", "Scooter", "Peanut"]
+# friends.extend(lucky_numbers)
+friends.append("Kevin")
+friends.insert(1, "Martin")
+friends.remove("Doug")
+# friends.clear()
+# friends.pop()
+friends.sort()
+lucky_numbers.sort()
+lucky_numbers.reverse()
+friends2 = friends.copy()
+print(friends.count("Melvin"))
+print(friends)
+print(lucky_numbers)
+print(friends2)
