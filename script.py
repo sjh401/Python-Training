@@ -40,20 +40,37 @@ from math import *
 # print(dougs[2])
 # print(dougs[-1])
 
-# lesson 8
-lucky_numbers = [4, 55, 19, 99, 8, 16, 23, 42]
-friends = ["Doug", "Melvin",  "Melvin", "Austin", "Melvin", "Scooter", "Peanut"]
-# friends.extend(lucky_numbers)
-friends.append("Kevin")
-friends.insert(1, "Martin")
-friends.remove("Doug")
-# friends.clear()
-# friends.pop()
-friends.sort()
-lucky_numbers.sort()
-lucky_numbers.reverse()
-friends2 = friends.copy()
-print(friends.count("Melvin"))
-print(friends)
-print(lucky_numbers)
-print(friends2)
+# # lesson 8 lists
+# lucky_numbers = [4, 55, 19, 99, 8, 16, 23, 42]
+# friends = ["Doug", "Melvin",  "Melvin", "Austin", "Melvin", "Scooter", "Peanut"]
+# # friends.extend(lucky_numbers)
+# friends.append("Kevin")
+# friends.insert(1, "Martin")
+# friends.remove("Doug")
+# # friends.clear()
+# # friends.pop()
+# friends.sort()
+# lucky_numbers.sort()
+# lucky_numbers.reverse()
+# friends2 = friends.copy()
+# print(friends.count("Melvin"))
+# print(friends)
+# print(lucky_numbers)
+# print(friends2)
+
+# # lesson 9 tuples
+# # way to store multiple types of information
+# # immutable
+# coordinates = (4, 5)
+# coordinates2 = [(7,8), (8,10), (4, 5)]
+# # coordinates[1] = 10
+# print(coordinates[1])
+# print(coordinates2[1][1])
+
+# lesson 10 functions
+def say_hi(name):
+    print("Hello " + name)
+# print("Top")
+say_hi("Jamie")
+say_hi("Jimbob")
+# print("Bottom")
