@@ -67,10 +67,17 @@ from math import *
 # print(coordinates[1])
 # print(coordinates2[1][1])
 
-# lesson 10 functions
-def say_hi(name):
-    print("Hello " + name)
-# print("Top")
-say_hi("Jamie")
-say_hi("Jimbob")
-# print("Bottom")
+# # lesson 10 functions
+# def say_hi(name):
+#     print("Hello " + name)
+# # print("Top")
+# say_hi("Jamie")
+# say_hi("Jimbob")
+# # print("Bottom")
+
+# # lesson 11 return
+# def cube(num):
+#     return num*num*num
+
+# result = cube(3)
+# print(result)
