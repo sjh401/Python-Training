@@ -81,3 +81,16 @@ from math import *
 
 # result = cube(3)
 # print(result)
+
+# # lesson 12 if else
+# is_blue = False
+# is_smol = True
+
+# if is_blue and is_smol:
+#     print("You are a blue and smol")
+# elif is_blue and not is_smol:
+#     print("You are a blue and big")
+# elif is_smol and not is_blue:
+#     print("You are a smol and not blue")
+# else:
+#     print("You are not blue or smol")
