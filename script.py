@@ -94,3 +94,30 @@ from math import *
 #     print("You are a smol and not blue")
 # else:
 #     print("You are not blue or smol")
+
+# # lesson 13 if comparisons
+# def max_nim(num1, num2, num3):
+#     if num1 >= num2 and num1 >= num3:
+#         return num1
+#     elif num2 >= num1 and num2 >= num3:
+#         return num2
+#     else:
+#         return num2
+# print(max_nim(3,4,5))
+# print(max_nim(33,444,500))
+# print(max_nim(3333,444,500))
+
+# lesson 14 better calc
+num1 = float(input("Enter first number: "))
+property = input("Enter mathimatical property to use; Multiplication, Division, Addition, or Subtraction: ")
+num2 = float(input("Enter second number: "))
+if property == "Multiplication":
+    print(num1 * num2)
+elif property == "Division":
+    print(num1 / num2)
+elif property == "Addition":
+    print(num1 + num2)
+elif property == "Subtraction":
+    print(num1 - num2)
+else:
+    print("Enter valid property")
