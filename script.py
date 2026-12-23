@@ -107,17 +107,39 @@ from math import *
 # print(max_nim(33,444,500))
 # print(max_nim(3333,444,500))
 
-# lesson 14 better calc
-num1 = float(input("Enter first number: "))
-property = input("Enter mathimatical property to use; Multiplication, Division, Addition, or Subtraction: ")
-num2 = float(input("Enter second number: "))
-if property == "Multiplication":
-    print(num1 * num2)
-elif property == "Division":
-    print(num1 / num2)
-elif property == "Addition":
-    print(num1 + num2)
-elif property == "Subtraction":
-    print(num1 - num2)
-else:
-    print("Enter valid property")
+# # lesson 14 better calc
+# num1 = float(input("Enter first number: "))
+# property = input("Enter mathimatical property to use; Multiplication, Division, Addition, or Subtraction: ")
+# num2 = float(input("Enter second number: "))
+# if property == "Multiplication":
+#     print(num1 * num2)
+# elif property == "Division":
+#     print(num1 / num2)
+# elif property == "Addition":
+#     print(num1 + num2)
+# elif property == "Subtraction":
+#     print(num1 - num2)
+# else:
+#     print("Enter valid property")
+
+# # lesson 15 dictionaries - key vaalue pairs (object)
+# month_conversions = {
+#     "Jan": "January",
+#     "Feb": "February",
+#     "Mar": "March",
+#     "Apr": "April",
+#     "May": "May",
+#     "Jun": "June",
+#     "Jul": "July",
+#     "Aug": "August",
+#     "Sep": "September",
+#     "Oct": "October",
+#     "Nov": "November",
+#     "Dec": "December"
+# }
+
+# print(month_conversions["Apr"])
+# print(month_conversions["Nov"])
+# print(month_conversions.get("Dec"))
+# print(month_conversions.get("Blu", "Not a valid key"))
+# print(month_conversions.get(1, "Not a valid key"))
