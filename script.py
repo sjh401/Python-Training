@@ -172,3 +172,27 @@ from math import *
 #     print("You are out of guesses. The answer was giraffe")
 # else:
 #     print("That is correct")
+
+# lesson 18 for loops
+# for in 
+letters = ["a", "b", "c"]
+
+for letter in "giraffe":
+    print(letter)
+
+for letter in letters:
+    print(letter)
+
+for index in range(3,10):
+    print(index)
+
+print(len(letters))
+
+for index in range(len(letters)):
+    print(letters[index])
+
+for index in range(5):
+    if index == 0:
+        print("first iteration")
+    else:
+        print("not first")
