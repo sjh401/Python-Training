@@ -153,3 +153,22 @@ from math import *
 
 # print(int)
 # print("Loop complete")
+
+# # lesson 17 guessing game while loop
+# secret_word = "giraffe"
+# guess = ""
+# guesses = 0
+# guess_limit = 3
+# out_of_guesses = False
+
+# while guess != secret_word and not(out_of_guesses):
+#     if guesses < guess_limit:
+#         guess = input("What animal am I thinking of? ")
+#         guesses += 1
+#     else:
+#         out_of_guesses = True
+
+# if out_of_guesses:
+#     print("You are out of guesses. The answer was giraffe")
+# else:
+#     print("That is correct")
