@@ -143,3 +143,13 @@ from math import *
 # print(month_conversions.get("Dec"))
 # print(month_conversions.get("Blu", "Not a valid key"))
 # print(month_conversions.get(1, "Not a valid key"))
+
+# # lesson 16 while loops
+# int = 0
+# # while condition/gaurd
+# while int <= 10:
+#     print(int)
+#     int += 1
+
+# print(int)
+# print("Loop complete")
