@@ -173,26 +173,38 @@ from math import *
 # else:
 #     print("That is correct")
 
-# lesson 18 for loops
-# for in 
-letters = ["a", "b", "c"]
+# # lesson 18 for loops
+# # for in 
+# letters = ["a", "b", "c"]
 
-for letter in "giraffe":
-    print(letter)
+# for letter in "giraffe":
+#     print(letter)
 
-for letter in letters:
-    print(letter)
+# for letter in letters:
+#     print(letter)
 
-for index in range(3,10):
-    print(index)
+# for index in range(3,10):
+#     print(index)
 
-print(len(letters))
+# print(len(letters))
 
-for index in range(len(letters)):
-    print(letters[index])
+# for index in range(len(letters)):
+#     print(letters[index])
 
-for index in range(5):
-    if index == 0:
-        print("first iteration")
-    else:
-        print("not first")
+# for index in range(5):
+#     if index == 0:
+#         print("first iteration")
+#     else:
+#         print("not first")
+
+# lesson 19 exponent
+print(2**4)
+
+def raise_to_power(base_num, pow_num):
+    result = 1
+    for index in range(pow_num):
+        result *= base_num
+    return result
+    # return base_num ** pow_num
+
+print(raise_to_power(2,3))
